@@ -1,0 +1,326 @@
+Raspberry Pi 4 Model B Rev 1.5 | ncnn 1.0.20261020 | 288 imagenes | 14 variantes
+[1/14] yolo11n_s0_fp16: precision sobre 288 imagenes ...
+  50/288  (48 s)
+  100/288  (102 s)
+  150/288  (140 s)
+  200/288  (184 s)
+  250/288  (257 s)
+  yolo11n_s0_fp16: latencia (30 + 100) ...
+  -> 5.09 MB | 2296 pred. | inferencia 402 ms | latencia 415 ms (p95 740) | temp=54.0'C throttled=0x0
+[2/14] yolo11n_s0_fp32: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (93 s)
+  150/288  (130 s)
+  200/288  (174 s)
+  250/288  (247 s)
+  yolo11n_s0_fp32: latencia (30 + 100) ...
+  -> 10.03 MB | 2311 pred. | inferencia 402 ms | latencia 416 ms (p95 748) | temp=56.0'C throttled=0x0
+[3/14] yolo11n_s0_int8-nodfl: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (87 s)
+  150/288  (121 s)
+  200/288  (162 s)
+  250/288  (233 s)
+  yolo11n_s0_int8-nodfl: latencia (30 + 100) ...
+  -> 2.65 MB | 1518 pred. | inferencia 342 ms | latencia 357 ms (p95 795) | temp=53.0'C throttled=0x0
+[4/14] yolo11n_s0_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (86 s)
+  150/288  (119 s)
+  200/288  (160 s)
+  250/288  (231 s)
+  yolo11n_s0_int8-nohead: latencia (30 + 100) ...
+  -> 3.06 MB | 1544 pred. | inferencia 333 ms | latencia 347 ms (p95 748) | temp=54.5'C throttled=0x0
+[5/14] yolo11n_s0_int8-random: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (88 s)
+  150/288  (121 s)
+  200/288  (163 s)
+  250/288  (234 s)
+  yolo11n_s0_int8-random: latencia (30 + 100) ...
+  -> 2.65 MB | 1689 pred. | inferencia 341 ms | latencia 354 ms (p95 714) | temp=53.5'C throttled=0x0
+[6/14] yolo26n_s0_fp16: precision sobre 288 imagenes ...
+  50/288  (44 s)
+  100/288  (91 s)
+  150/288  (127 s)
+  200/288  (170 s)
+  250/288  (243 s)
+  yolo26n_s0_fp16: latencia (30 + 100) ...
+  -> 4.7 MB | 2370 pred. | inferencia 379 ms | latencia 400 ms (p95 756) | temp=54.5'C throttled=0x0
+[7/14] yolo26n_s0_fp32: precision sobre 288 imagenes ...
+  50/288  (44 s)
+  100/288  (91 s)
+  150/288  (128 s)
+  200/288  (172 s)
+  250/288  (245 s)
+  yolo26n_s0_fp32: latencia (30 + 100) ...
+  -> 9.24 MB | 2396 pred. | inferencia 384 ms | latencia 398 ms (p95 755) | temp=55.5'C throttled=0x0
+[8/14] yolo26n_s0_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (86 s)
+  150/288  (119 s)
+  200/288  (159 s)
+  250/288  (228 s)
+  yolo26n_s0_int8-nohead: latencia (30 + 100) ...
+  -> 2.58 MB | 1873 pred. | inferencia 318 ms | latencia 332 ms (p95 786) | temp=54.5'C throttled=0x0
+[9/14] yolo26n_s0_int8-random: precision sobre 288 imagenes ...
+  50/288  (41 s)
+  100/288  (87 s)
+  150/288  (120 s)
+  200/288  (160 s)
+  250/288  (230 s)
+  yolo26n_s0_int8-random: latencia (30 + 100) ...
+  -> 2.46 MB | 1857 pred. | inferencia 327 ms | latencia 340 ms (p95 826) | temp=55.5'C throttled=0x0
+[10/14] yolov8n_s0_fp16: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (95 s)
+  150/288  (132 s)
+  200/288  (176 s)
+  250/288  (250 s)
+  yolov8n_s0_fp16: latencia (30 + 100) ...
+  -> 6.1 MB | 2882 pred. | inferencia 407 ms | latencia 421 ms (p95 687) | temp=56.0'C throttled=0x0
+[11/14] yolov8n_s0_fp32: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (94 s)
+  150/288  (131 s)
+  200/288  (175 s)
+  250/288  (249 s)
+  yolov8n_s0_fp32: latencia (30 + 100) ...
+  -> 12.07 MB | 2892 pred. | inferencia 405 ms | latencia 421 ms (p95 702) | temp=54.5'C throttled=0x0
+[12/14] yolov8n_s0_int8-nodfl: precision sobre 288 imagenes ...
+  50/288  (41 s)
+  100/288  (86 s)
+  150/288  (120 s)
+  200/288  (160 s)
+  250/288  (230 s)
+  yolov8n_s0_int8-nodfl: latencia (30 + 100) ...
+  -> 3.14 MB | 2114 pred. | inferencia 332 ms | latencia 344 ms (p95 688) | temp=55.0'C throttled=0x0
+[13/14] yolov8n_s0_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (89 s)
+  150/288  (123 s)
+  200/288  (165 s)
+  250/288  (237 s)
+  yolov8n_s0_int8-nohead: latencia (30 + 100) ...
+  -> 3.97 MB | 2249 pred. | inferencia 351 ms | latencia 364 ms (p95 663) | temp=55.0'C throttled=0x0
+[14/14] yolov8n_s0_int8-random: precision sobre 288 imagenes ...
+  50/288  (41 s)
+  100/288  (87 s)
+  150/288  (120 s)
+  200/288  (160 s)
+  250/288  (231 s)
+  yolov8n_s0_int8-random: latencia (30 + 100) ...
+  -> 3.14 MB | 2308 pred. | inferencia 331 ms | latencia 344 ms (p95 689) | temp=55.0'C throttled=0x0
+Listo -> results/RPi4B
+Raspberry Pi 4 Model B Rev 1.5 | ncnn 1.0.20261020 | 288 imagenes | 42 variantes
+[1/42] yolo11n_s0_fp16: ya hecho
+[2/42] yolo11n_s0_fp32: ya hecho
+[3/42] yolo11n_s0_int8-nodfl: ya hecho
+[4/42] yolo11n_s0_int8-nohead: ya hecho
+[5/42] yolo11n_s0_int8-random: ya hecho
+[6/42] yolo11n_s1_fp16: precision sobre 288 imagenes ...
+  50/288  (48 s)
+  100/288  (97 s)
+  150/288  (133 s)
+  200/288  (181 s)
+  250/288  (255 s)
+  -> 5.09 MB | 4231 pred. | inferencia 404 ms
+[7/42] yolo11n_s1_fp32: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (93 s)
+  150/288  (130 s)
+  200/288  (175 s)
+  250/288  (248 s)
+  -> 10.03 MB | 4283 pred. | inferencia 407 ms
+[8/42] yolo11n_s1_int8-nodfl: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (87 s)
+  150/288  (122 s)
+  200/288  (163 s)
+  250/288  (234 s)
+  -> 2.65 MB | 2682 pred. | inferencia 341 ms
+[9/42] yolo11n_s1_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (87 s)
+  150/288  (121 s)
+  200/288  (162 s)
+  250/288  (233 s)
+  -> 3.06 MB | 2799 pred. | inferencia 337 ms
+[10/42] yolo11n_s1_int8-random: precision sobre 288 imagenes ...
+  50/288  (43 s)
+  100/288  (88 s)
+  150/288  (122 s)
+  200/288  (162 s)
+  250/288  (233 s)
+  -> 2.65 MB | 2939 pred. | inferencia 340 ms
+[11/42] yolo11n_s2_fp16: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (93 s)
+  150/288  (130 s)
+  200/288  (174 s)
+  250/288  (248 s)
+  -> 5.09 MB | 1888 pred. | inferencia 398 ms
+[12/42] yolo11n_s2_fp32: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (93 s)
+  150/288  (130 s)
+  200/288  (174 s)
+  250/288  (247 s)
+  -> 10.03 MB | 1904 pred. | inferencia 399 ms
+[13/42] yolo11n_s2_int8-nodfl: precision sobre 288 imagenes ...
+  50/288  (43 s)
+  100/288  (88 s)
+  150/288  (122 s)
+  200/288  (163 s)
+  250/288  (235 s)
+  -> 2.65 MB | 1271 pred. | inferencia 341 ms
+[14/42] yolo11n_s2_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (88 s)
+  150/288  (121 s)
+  200/288  (162 s)
+  250/288  (233 s)
+  -> 3.06 MB | 1308 pred. | inferencia 337 ms
+[15/42] yolo11n_s2_int8-random: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (88 s)
+  150/288  (122 s)
+  200/288  (164 s)
+  250/288  (235 s)
+  -> 2.65 MB | 1383 pred. | inferencia 340 ms
+[16/42] yolo26n_s0_fp16: ya hecho
+[17/42] yolo26n_s0_fp32: ya hecho
+[18/42] yolo26n_s0_int8-nohead: ya hecho
+[19/42] yolo26n_s0_int8-random: ya hecho
+[20/42] yolo26n_s1_fp16: precision sobre 288 imagenes ...
+  50/288  (44 s)
+  100/288  (92 s)
+  150/288  (128 s)
+  200/288  (171 s)
+  250/288  (244 s)
+  -> 4.7 MB | 2300 pred. | inferencia 376 ms
+[21/42] yolo26n_s1_fp32: precision sobre 288 imagenes ...
+  50/288  (43 s)
+  100/288  (90 s)
+  150/288  (126 s)
+  200/288  (169 s)
+  250/288  (241 s)
+  -> 9.24 MB | 2328 pred. | inferencia 372 ms
+[22/42] yolo26n_s1_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (86 s)
+  150/288  (119 s)
+  200/288  (160 s)
+  250/288  (230 s)
+  -> 2.58 MB | 1890 pred. | inferencia 316 ms
+[23/42] yolo26n_s1_int8-random: precision sobre 288 imagenes ...
+  50/288  (41 s)
+  100/288  (87 s)
+  150/288  (120 s)
+  200/288  (161 s)
+  250/288  (232 s)
+  -> 2.46 MB | 1882 pred. | inferencia 323 ms
+[24/42] yolo26n_s2_fp16: precision sobre 288 imagenes ...
+  50/288  (44 s)
+  100/288  (92 s)
+  150/288  (128 s)
+  200/288  (172 s)
+  250/288  (244 s)
+  -> 4.7 MB | 2959 pred. | inferencia 380 ms
+[25/42] yolo26n_s2_fp32: precision sobre 288 imagenes ...
+  50/288  (44 s)
+  100/288  (90 s)
+  150/288  (126 s)
+  200/288  (168 s)
+  250/288  (240 s)
+  -> 9.24 MB | 3000 pred. | inferencia 375 ms
+[26/42] yolo26n_s2_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (87 s)
+  150/288  (120 s)
+  200/288  (160 s)
+  250/288  (230 s)
+  -> 2.58 MB | 2217 pred. | inferencia 318 ms
+[27/42] yolo26n_s2_int8-random: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (87 s)
+  150/288  (121 s)
+  200/288  (162 s)
+  250/288  (233 s)
+  -> 2.46 MB | 2192 pred. | inferencia 324 ms
+[28/42] yolov8n_s0_fp16: ya hecho
+[29/42] yolov8n_s0_fp32: ya hecho
+[30/42] yolov8n_s0_int8-nodfl: ya hecho
+[31/42] yolov8n_s0_int8-nohead: ya hecho
+[32/42] yolov8n_s0_int8-random: ya hecho
+[33/42] yolov8n_s1_fp16: precision sobre 288 imagenes ...
+  50/288  (46 s)
+  100/288  (95 s)
+  150/288  (132 s)
+  200/288  (176 s)
+  250/288  (251 s)
+  -> 6.1 MB | 4869 pred. | inferencia 405 ms
+[34/42] yolov8n_s1_fp32: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (95 s)
+  150/288  (132 s)
+  200/288  (176 s)
+  250/288  (250 s)
+  -> 12.07 MB | 4913 pred. | inferencia 403 ms
+[35/42] yolov8n_s1_int8-nodfl: precision sobre 288 imagenes ...
+  50/288  (41 s)
+  100/288  (87 s)
+  150/288  (121 s)
+  200/288  (161 s)
+  250/288  (232 s)
+  -> 3.14 MB | 3452 pred. | inferencia 330 ms
+[36/42] yolov8n_s1_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (89 s)
+  150/288  (123 s)
+  200/288  (165 s)
+  250/288  (236 s)
+  -> 3.97 MB | 3597 pred. | inferencia 348 ms
+[37/42] yolov8n_s1_int8-random: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (87 s)
+  150/288  (121 s)
+  200/288  (161 s)
+  250/288  (232 s)
+  -> 3.14 MB | 3706 pred. | inferencia 332 ms
+[38/42] yolov8n_s2_fp16: precision sobre 288 imagenes ...
+  50/288  (46 s)
+  100/288  (95 s)
+  150/288  (133 s)
+  200/288  (177 s)
+  250/288  (251 s)
+  -> 6.1 MB | 2414 pred. | inferencia 413 ms
+[39/42] yolov8n_s2_fp32: precision sobre 288 imagenes ...
+  50/288  (45 s)
+  100/288  (95 s)
+  150/288  (132 s)
+  200/288  (177 s)
+  250/288  (251 s)
+  -> 12.07 MB | 2427 pred. | inferencia 410 ms
+[40/42] yolov8n_s2_int8-nodfl: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (87 s)
+  150/288  (121 s)
+  200/288  (161 s)
+  250/288  (233 s)
+  -> 3.14 MB | 1557 pred. | inferencia 331 ms
+[41/42] yolov8n_s2_int8-nohead: precision sobre 288 imagenes ...
+  50/288  (42 s)
+  100/288  (89 s)
+  150/288  (123 s)
+  200/288  (165 s)
+  250/288  (237 s)
+  -> 3.97 MB | 1644 pred. | inferencia 348 ms
+[42/42] yolov8n_s2_int8-random: precision sobre 288 imagenes ...
+  50/288  (41 s)
+  100/288  (87 s)
+  150/288  (121 s)
+  200/288  (162 s)
+  250/288  (233 s)
+  -> 3.14 MB | 1697 pred. | inferencia 332 ms
+Listo -> results/RPi4B

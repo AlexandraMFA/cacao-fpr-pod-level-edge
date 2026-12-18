@@ -1,0 +1,4 @@
+modelo,h0_mazorca,h0_aleatoria,h0_brecha_pct,m1_mazorca,m1_aleatoria,m1_brecha_pct,m2_mazorca,m2_aleatoria,m2_brecha_pct,m3_mazorca,m3_aleatoria,m3_brecha_pct
+yolov8n,0.801,0.897,11.9,0.711,0.896,26.0,0.877,0.938,7.0,0.921,0.938,1.9
+yolo11n,0.768,0.91,18.5,0.681,0.909,33.5,0.859,0.941,9.6,0.913,0.934,2.2
+yolo26n,0.73,0.897,22.9,0.657,0.88,34.0,0.865,0.954,10.4,0.912,0.948,4.0

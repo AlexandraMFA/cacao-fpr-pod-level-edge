@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the article and the dataset."
+title: "Pod-Level Evaluation and Edge Quantization of Lightweight YOLO Detectors for Early Frosty Pod Rot in Cacao (code and results)"
+type: software
+license: AGPL-3.0
+authors:
+  - family-names: "Flores"
+    given-names: "Alexandra Macarena"
+  - family-names: "Ortega-Chávez"
+    given-names: "Kevin"
+  - family-names: "Huilca"
+    given-names: "Víctor José"
+  - family-names: "Cárdenas Sánchez"
+    given-names: "Silvia Elizabeth"
+repository-code: "https://github.com/[user]/cacao-fpr-pod-level-edge"
+keywords: [cacao, frosty pod rot, moniliasis, Moniliophthora roreri, YOLO, data leakage, quantization, NCNN, Raspberry Pi]
+references:
+  - type: dataset
+    title: "CocoaMoniliaDataSet"
+    doi: "10.5281/zenodo.17716661"
+    license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Pod-Level Evaluation and Edge Quantization of Lightweight YOLO Detectors for Early Frosty Pod Rot in Cacao"
+  journal: "IEEE Access"
+  year: 2026
+  authors:
+    - family-names: "Flores"
+      given-names: "Alexandra Macarena"
+    - family-names: "Ortega-Chávez"
+      given-names: "Kevin"
+    - family-names: "Huilca"
+      given-names: "Víctor José"
+    - family-names: "Cárdenas Sánchez"
+      given-names: "Silvia Elizabeth"

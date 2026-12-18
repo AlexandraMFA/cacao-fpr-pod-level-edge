@@ -1,0 +1,13 @@
+{
+ "clases_test": {
+  "h0": 98,
+  "m1": 62,
+  "m2": 59,
+  "m3": 67,
+  "m4": 2
+ },
+ "mayoritaria": 0.3402777777777778,
+ "azar_balanceado": 0.2,
+ "area_cajas_media": 0.22661269338609719,
+ "area_cajas_mediana": 0.217163813725
+}

@@ -1,0 +1,14 @@
+# Versions used in the article (Windows laptop, NVIDIA RTX 3060 Laptop GPU):
+#   Python 3.11.18, PyTorch 2.14.1 + CUDA 12.6, Ultralytics 8.4.208
+# Install PyTorch first, from the CUDA 12.6 index:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+ultralytics==8.4.208
+pycocotools
+numpy
+pandas
+scipy
+tabulate
+opencv-python
+pillow
+matplotlib
+ncnn            # NCNN Python bindings (Raspberry Pi: version 1.0.20261020)

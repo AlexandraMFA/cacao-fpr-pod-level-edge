@@ -1,0 +1,68 @@
+{
+ "seed": 0,
+ "imagenes": 1913,
+ "mazorcas": 913,
+ "mazorcas_en_mas_de_un_subconjunto": 266,
+ "mazorcas_con_mas_de_una_foto": 420,
+ "por_subconjunto": {
+  "train": {
+   "imagenes": 1338,
+   "mazorcas": 741,
+   "instancias": {
+    "h0": 522,
+    "m1": 308,
+    "m2": 285,
+    "m3": 348,
+    "m4": 25
+   }
+  },
+  "val": {
+   "imagenes": 287,
+   "mazorcas": 243,
+   "instancias": {
+    "h0": 110,
+    "m1": 66,
+    "m2": 59,
+    "m3": 72,
+    "m4": 6
+   }
+  },
+  "test": {
+   "imagenes": 288,
+   "mazorcas": 244,
+   "instancias": {
+    "h0": 114,
+    "m1": 64,
+    "m2": 62,
+    "m3": 79,
+    "m4": 8
+   }
+  },
+  "test_fugada": {
+   "imagenes": 187,
+   "mazorcas": 151,
+   "instancias": {
+    "h0": 62,
+    "m1": 42,
+    "m2": 45,
+    "m3": 51,
+    "m4": 2
+   }
+  },
+  "test_limpia": {
+   "imagenes": 101,
+   "mazorcas": 93,
+   "instancias": {
+    "h0": 52,
+    "m1": 22,
+    "m2": 17,
+    "m3": 28,
+    "m4": 6
+   }
+  }
+ },
+ "test_imagenes_fugadas_desde_train": 187,
+ "test_imagenes_fugadas_desde_train_o_val": 208,
+ "pct_test_fugado_train": 64.9,
+ "pct_test_fugado_train_o_val": 72.2
+}

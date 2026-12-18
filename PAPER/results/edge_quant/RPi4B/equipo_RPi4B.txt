@@ -1,0 +1,6 @@
+Equipo: Raspberry Pi 4 Model B Rev 1.5
+RAM: 7.6Gi
+SO: Linux 6.1.0-rpi6-rpi-v8 aarch64
+ncnn 1.0.20261020 | numpy 1.24.2 | opencv 4.6.0
+Temperatura inicial: temp=40.4'C | throttled=0x0
+Temperatura final: temp=42.3'C | throttled=0x0

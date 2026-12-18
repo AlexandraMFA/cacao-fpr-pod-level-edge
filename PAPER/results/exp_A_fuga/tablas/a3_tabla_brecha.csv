@@ -1,0 +1,4 @@
+modelo,mAP_por_mazorca,m1_por_mazorca,n_por_mazorca,mAP_aleatoria,m1_aleatoria,n_aleatoria,brecha_mAP,brecha_mAP_pct,brecha_m1,brecha_m1_pct,p_welch_mAP
+yolov8n,0.827 ± 0.019,0.711 ± 0.042,3,0.917 ± 0.011,0.896 ± 0.030,3,0.09,10.9,0.185,26.0,0.0048
+yolo11n,0.805 ± 0.036,0.681 ± 0.075,3,0.924 ± 0.012,0.909 ± 0.010,3,0.118,14.7,0.228,33.5,0.0214
+yolo26n,0.791 ± 0.029,0.657 ± 0.066,3,0.920 ± 0.011,0.880 ± 0.033,3,0.129,16.3,0.223,34.0,0.0095

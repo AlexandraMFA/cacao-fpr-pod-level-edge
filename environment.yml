@@ -1,0 +1,14 @@
+name: moniliasis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - "ultralytics>=8.4.0"   # YOLO26 requiere 8.4.0 o superior
+      - pandas
+      - opencv-python
+      - pillow
+      - matplotlib
+      - requests
+# PyTorch con GPU se instala aparte (README, paso 3) para elegir la version CUDA correcta.

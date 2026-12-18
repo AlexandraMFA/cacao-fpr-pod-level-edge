@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+# Dataset images and generated splits (download from Zenodo; regenerate with the scripts)
+data/raw/
+data/official/all/
+data/grouped_s0/train/
+data/grouped_s0/val/
+data/grouped_s0/test/
+data/grouped_s0/data.yaml
+PAPER/data/
+# Weights, exports and kits (published as Release assets)
+*.pt
+*.onnx
+*.bin
+*_ncnn_model/
+PAPER/edge_quant_kit/
+PAPER/tools/
+*.zip
+# Training runs: only results.csv and args.yaml are kept
+runs/**/weights/
+runs/**/*.jpg
+runs/**/*.png
+PAPER/runs/**/weights/
+PAPER/runs/**/*.jpg
+PAPER/runs/**/*.png

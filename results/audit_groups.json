@@ -1,0 +1,29 @@
+{
+ "images": 1913,
+ "groups": 913,
+ "visual_links": 84,
+ "temporal_links": 985,
+ "group_size_distribution": {
+  "1": 493,
+  "2": 175,
+  "3": 120,
+  "4": 57,
+  "5": 24,
+  "6": 18,
+  "7": 8,
+  "8": 8,
+  "9": 1,
+  "10": 1,
+  "11": 3,
+  "12": 1,
+  "14": 1,
+  "16": 1,
+  "17": 1,
+  "23": 1
+ },
+ "groups_crossing_splits": 0,
+ "leakage_official_split": {},
+ "thr": 10,
+ "time_window_s": 30,
+ "images_with_exif_time": 1570
+}
